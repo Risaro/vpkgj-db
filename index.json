@@ -1,5 +1,5 @@
 {
- "version": "2d3fddba6117",
+ "version": "8737be0298ad",
  "categories": {
   "ports": [
    {
@@ -2245,14 +2245,14 @@
    {
     "titleid": "KOTR00001",
     "name": "Star Wars: Knights of the Old Republic",
-    "version": "01.01",
+    "version": "0.5.2",
     "author": "Kayse Nour",
     "lang": "ru",
-    "vpk": "https://firsts3.ru/vpkgj/ports/KOTR00001/j3Pjg8MKx9Bm/KOTOR.vpk",
-    "data": "https://firsts3.ru/vpkgj/ports/KOTR00001/66r14jgo1X65/data.zip",
+    "vpk": "https://firsts3.ru/vpkgj/ports/KOTR00001/UtKp4xEnqsM2/KOTOR.vpk",
+    "data": "https://firsts3.ru/vpkgj/ports/KOTR00001/1e06fkO1N9sg/data.zip",
     "data_path": "ux0:data",
-    "size": 2602049,
-    "sha256": "01f4b00c509b61de2f0e3b738d478e003bee48a2d95a7cbb0b8f99ed09dac743",
+    "size": 2227995,
+    "sha256": "721e0f231d8a3d86538e5bf496f5782dc04dc44b6074452e83af36f26cf4d5b8",
     "requires": "kubridge,libshacccg",
     "icon": "ports/KOTR00001/icon-f7b4f45bf8.jpg",
     "shots": [
@@ -2260,7 +2260,7 @@
      "ports/KOTR00001/s2.jpg",
      "ports/KOTR00001/s3.jpg"
     ],
-    "description": "Представляем вашему внимаю Star Wars: Knights of the Old Republic на русском.\\n\\nЧто вас ждет:\\n\\n- Полностью перенесена русификация и адаптирована под PS Vita.\\n- Визуально изменены элементы управления, теперь будто игра и делалась для Sony.\\n- Востановленный контент."
+    "description": "Представляем вашему внимаю Star Wars: Knights of the Old Republic на русском.\\n\\nЧто вас ждет:\\n\\n- Полностью перенесена русификация и адаптирована под PS Vita.\\n- Визуально изменены элементы управления, теперь будто игра и делалась для Sony."
    },
    {
     "titleid": "MKWV00001",
