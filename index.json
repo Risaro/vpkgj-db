@@ -1,5 +1,5 @@
 {
- "version": "9d691fcfaf93",
+ "version": "ebe73322f6f0",
  "categories": {
   "ports": [
    {
@@ -10590,6 +10590,24 @@
     "requires": "repatch,kubridge,libshacccg",
     "icon": "ports/POPS00001/icon-556ed6e5ea.jpg",
     "description": "Порт Prince of Persia: The Sands of Time с Нокии"
+   },
+   {
+    "titleid": "GOWB00001",
+    "name": "God of War: Betrayal",
+    "version": "1.00",
+    "author": "Loki D.S.",
+    "lang": "ru",
+    "vpk": "https://firsts3.ru/vpkgj/ports/GOWB00001/CF9KrLHba4ke/gow_betrayal.vpk",
+    "size": 685637,
+    "sha256": "e52ccf2e70346b0c9d1c17d824b2e3377f6f47fb9c1ad8152ff17400405910ab",
+    "icon": "ports/GOWB00001/icon-27e5556ff5.jpg",
+    "shots": [
+     "ports/GOWB00001/shot-0041e11788.jpg",
+     "ports/GOWB00001/shot-e20c7cb01e.jpg",
+     "ports/GOWB00001/shot-b4570370f7.jpg",
+     "ports/GOWB00001/shot-6eb16c0d83.jpg"
+    ],
+    "description": "God of War: Betrayal\\n\\nИтак, друзья, представляем вашему вниманию наш пятый порт по счёту - каноничную часть из серии God of War, а именно Betrayal! Примечательно, что это единственная игра франшизы, которая официально не выходила на консолях PlayStation - официальный релиз был только на платформе Java.\\n\\nСобытия Betrayal разворачиваются в греческой саге между Ghost of Sparta и God of War II. В своё время игра получила высокие оценки от профильной прессы: IGN - 9/10, Pocket Gamer - 8/10, средний балл на GameRankings - 77%, и вполне заслуженно.\\n\\nО порте:\\n- Основан на исходном коде порта для PSP, поэтому все его фишки (включая русский и украинский языки) перекочевали и в нашу версию. \\n- Честные 16:9 с разрешением 640×360 (мы пробовали нативные 544p, но для такой пиксельной графики это больно для глаз, а 360p - идеально).\\n- Выбор между оригинальными 25 FPS и плавными 30 FPS в настройках игры.\\n- В QTE-сценах подсказка «OK» соответствует кнопке «Крест» (✕).\\n- Порт полностью протестирован и проходится от начала до конца. (Спасибо нашему топ тестеру Aslan)"
    }
   ],
   "homebrew": [
