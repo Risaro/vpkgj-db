@@ -1,5 +1,5 @@
 {
- "version": "4ab025f93ce9",
+ "version": "20caf5eb97b0",
  "categories": {
   "ports": [
    {
@@ -10585,6 +10585,7 @@
     "author": "Loki D.S.",
     "lang": "ru",
     "vpk": "https://firsts3.ru/vpkgj/ports/POPS00001/LGIzvPLMhBrh/pop_sot_vita_1_.vpk",
+    "mirror": "https://drive.usercontent.google.com/download?id=1wFs4oyr5i-puD86Qb17vgI2Fgi7rRALk&export=download&confirm=t",
     "size": 861501,
     "sha256": "61339541a55a5b9dc94b721fb73a7e655e7d6a6bf1bb683b49d9c5e3796410a7",
     "requires": "repatch,kubridge,libshacccg",
