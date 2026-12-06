@@ -1,5 +1,5 @@
 {
- "version": "a8c11794afe2",
+ "version": "321889871fe0",
  "categories": {
   "ports": [
    {
@@ -10564,7 +10564,7 @@
     "name": "Star Wars: Republic Commando",
     "version": "1.00",
     "author": "ianfrombailey",
-    "lang": "ru",
+    "lang": "en",
     "vpk": "https://github.com/ianfrombailey/deltasquad/releases/download/v.release/deltasquad.vpk",
     "data": "https://firsts3.ru/vpkgj/ports/DLTA00001/oF14wL4GYap2/SWDS.zip",
     "data_path": "ux0:data",
