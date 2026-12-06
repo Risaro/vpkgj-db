@@ -1,5 +1,5 @@
 {
- "version": "1a9940a5ee79",
+ "version": "c847cd06d145",
  "categories": {
   "ports": [
    {
@@ -10698,7 +10698,7 @@
     "name": "OpenCMR2",
     "version": "1.00",
     "author": "DrakonPL",
-    "lang": "ru",
+    "lang": "en",
     "vpk": "https://firsts3.ru/vpkgj/ports/OCMR20001/e1QlwnVbByOZ/opencmr2_v2.vpk",
     "data": "https://firsts3.ru/vpkgj/ports/OCMR20001/liVm67XfxdoH/CMR2.zip",
     "data_path": "ux0:data",
