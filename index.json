@@ -1,5 +1,5 @@
 {
- "version": "8d26fbdaa962",
+ "version": "d47b71d23583",
  "categories": {
   "ports": [
    {
@@ -10600,6 +10600,7 @@
     "vpk": "https://firsts3.ru/vpkgj/ports/GOWB00001/CF9KrLHba4ke/gow_betrayal.vpk",
     "size": 685637,
     "sha256": "e52ccf2e70346b0c9d1c17d824b2e3377f6f47fb9c1ad8152ff17400405910ab",
+    "requires": "repatch,kubridge,libshacccg",
     "icon": "ports/GOWB00001/icon-27e5556ff5.jpg",
     "shots": [
      "ports/GOWB00001/shot-0041e11788.jpg",
